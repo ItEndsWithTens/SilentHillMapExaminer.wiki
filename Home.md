@@ -1,0 +1,1 @@
+This wiki is meant to be a collection of technical info about the Silent Hill engine, and with any luck will grow as details become evident through exploration. See each page for specific info about a given topic.
