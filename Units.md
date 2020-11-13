@@ -2,7 +2,7 @@ Position
 ========
 The Playstation had no floating point hardware, and subsequently positions in Silent Hill appear to be fixed point numbers in the [Q](https://en.wikipedia.org/wiki/Q_(number_format)) format, with a varying number of fractional bits depending on the task at hand.
 
-Harry and the camera are likely positioned by Q24.8 values, producing a coordinate system where one unit is equal to one meter, or one world tile (e.g. the square sidewalk pavers seen in the normal world). 0,0 is thus placed roughly at the intersection of Bachman Road and Matheson Street.
+Harry and the camera are likely positioned by Q20.12 values, producing a coordinate system where one unit is equal to one meter, or one world tile (e.g. the square sidewalk pavers seen in the normal world). 0,0 is thus placed roughly at the intersection of Bachman Road and Matheson Street.
 
 Rotation
 ========
