@@ -1,1 +1,3 @@
 This wiki is meant to be a collection of technical info about the Silent Hill engine, and with any luck will grow as details become evident through exploration. See each page for specific info about a given topic.
+
+**This is all a work in progress!** Please keep in mind that none of the information here is meant to be taken as authoritative. These pages will be filled with best guesses and working theories, but for the time being it's all still tentative, and may be wrong in ways large and small. Check back periodically for updates.
